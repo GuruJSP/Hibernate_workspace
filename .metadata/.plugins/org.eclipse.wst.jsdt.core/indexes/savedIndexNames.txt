@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+C:\Users\qspte\Desktop\Copied WorkSpace\Hibernate(A2)_WorkSpace\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+2230978809.index
+1350874570.index
+1466565994.index
+3214471346.index
+3953911152.index
+981750458.index
+4112870776.index
